@@ -5,13 +5,13 @@
 class HarnessDeck < Formula
   desc "Unified dashboard for AI coding work across harnesses and projects"
   homepage "https://github.com/TaylorFinklea/harness-deck"
-  version "0.2.18"
+  version "0.2.19"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/TaylorFinklea/harness-deck/releases/download/v0.2.18/harness-deck_0.2.18_darwin_amd64.tar.gz"
-      sha256 "6df394fd1710079751bb2da346eac008b181df0d7810469785ebeb241354ee3d"
+      url "https://github.com/TaylorFinklea/harness-deck/releases/download/v0.2.19/harness-deck_0.2.19_darwin_amd64.tar.gz"
+      sha256 "a33c4dd3e27f4734f89f35f87aa8f52c64a071a3c1c60194f48cad17fa0dab94"
 
       define_method(:install) do
         bin.install "harness-deck"
@@ -19,8 +19,8 @@ class HarnessDeck < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/TaylorFinklea/harness-deck/releases/download/v0.2.18/harness-deck_0.2.18_darwin_arm64.tar.gz"
-      sha256 "c143a01ce1ec9c7efd495b477989b4001aa96c0433a34b3cc980b7e0a05b5ea9"
+      url "https://github.com/TaylorFinklea/harness-deck/releases/download/v0.2.19/harness-deck_0.2.19_darwin_arm64.tar.gz"
+      sha256 "7dca30d1813115814a71b1a793aef2055d26f6ea96c290b7b9e241c8a1a92091"
 
       define_method(:install) do
         bin.install "harness-deck"
@@ -31,16 +31,16 @@ class HarnessDeck < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TaylorFinklea/harness-deck/releases/download/v0.2.18/harness-deck_0.2.18_linux_amd64.tar.gz"
-      sha256 "79bd86b1b4b20ef94c3c3d5101f02c9f7d0d238fa4138c45c956dc772923c762"
+      url "https://github.com/TaylorFinklea/harness-deck/releases/download/v0.2.19/harness-deck_0.2.19_linux_amd64.tar.gz"
+      sha256 "321dba54f9563346377b7935dabaaab045c0ae527b07ff592c4d25ce48934a22"
       define_method(:install) do
         bin.install "harness-deck"
         bin.install_symlink "harness-deck" => "hdeck"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TaylorFinklea/harness-deck/releases/download/v0.2.18/harness-deck_0.2.18_linux_arm64.tar.gz"
-      sha256 "ba2d1016b37381e459135af4668915574421c86f70d4ac3ad45467d74666a41a"
+      url "https://github.com/TaylorFinklea/harness-deck/releases/download/v0.2.19/harness-deck_0.2.19_linux_arm64.tar.gz"
+      sha256 "2da8c94d0ed815d9ebda1f8f02852b9fe46e41d60b53231f021d50dc49e6b6a8"
       define_method(:install) do
         bin.install "harness-deck"
         bin.install_symlink "harness-deck" => "hdeck"
