@@ -1,6 +1,6 @@
 cask "saberkeys" do
-  version "1.0.0"
-  sha256 "c50d3b8e5340d3d25f85dbb61c7071b190d37a20e13a5bf2469b0915d0846f59"
+  version "1.0.1"
+  sha256 "da5286665afa5b8a90b83482ee346bad1c876a2cf3eadb55dcced955ab9b172c"
 
   url "https://github.com/TaylorFinklea/saberglow/releases/download/v#{version}/SaberKeys.zip"
   name "SaberKeys"
