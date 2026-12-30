@@ -1,6 +1,6 @@
 cask "saberglow" do
-  version "1.0.1"
-  sha256 "667c02894864d113ba6bd72365d10dc5223fbce8b2f094e56902d1ac29bfd99b"
+  version "1.1.0"
+  sha256 "35685076e8f662660182d0f0bb0a849ef9287c37f712dd6873be41f8f44a2da8"
 
   url "https://github.com/TaylorFinklea/saberglow/releases/download/v#{version}/SaberGlow.zip"
   name "SaberGlow"
