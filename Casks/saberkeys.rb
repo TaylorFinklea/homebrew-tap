@@ -1,10 +1,10 @@
 cask "saberkeys" do
-  version "1.1.0"
-  sha256 "6c58e25661b683b1f3888880193bc1f571fbabdf05788fb160f6f358c8bfae48"
+  version "1.2.0"
+  sha256 "87d1b02ee3cb67b859ac500e964496bc088948bf35c704e3fcec839439b8a41b"
 
   url "https://github.com/TaylorFinklea/saberglow/releases/download/v#{version}/SaberKeys.zip"
   name "SaberKeys"
-  desc "Highlight Safari tabs and optionally remap Shift-Command-P to Command-K"
+  desc "Highlight Safari tabs with optional Command-K and Hyper K shortcuts"
   homepage "https://github.com/TaylorFinklea/saberglow"
 
   conflicts_with cask: "saberglow"
